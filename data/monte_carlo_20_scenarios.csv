@@ -1,0 +1,21 @@
+﻿scenario,family,params,N,mae_single_mm,rms_single_mm,mean_3d_mm,rms_3d_mm,pass_single_pct,pass_all3_pct,pass_3d_sphere_pct,gap_single_minus_3d_pp,gap_se_pp,gap_all3_minus_3d_pp
+Gaussian_iso_s0.6,Isotropic Gaussian,"sigma=0.6mm, rho=0, bias=0",20000,0.4834,0.6046,0.9545,1.0364,99.92,99.77,98.95,0.97,0.069,0.82
+Gaussian_iso_s0.8,Isotropic Gaussian,"sigma=0.8mm, rho=0, bias=0",20000,0.638,0.7987,1.2755,1.3841,98.77,96.27,90.03,8.74,0.2,6.24
+Gaussian_iso_s1.0,Isotropic Gaussian,"sigma=1.0mm, rho=0, bias=0",20000,0.7946,0.9976,1.5863,1.722,95.47,87.47,74.48,20.98,0.288,12.98
+Gaussian_iso_s1.2,Isotropic Gaussian,"sigma=1.2mm, rho=0, bias=0",20000,0.96,1.2018,1.9128,2.0746,90.48,74.03,57.46,33.01,0.333,16.57
+Gaussian_iso_s1.5,Isotropic Gaussian,"sigma=1.5mm, rho=0, bias=0",20000,1.2022,1.5068,2.3968,2.6005,81.43,54.45,38.02,43.41,0.35,16.42
+Gaussian_s1.2_rho-0.4,Correlated Gaussian,"sigma=1.2mm, rho=-0.4",20000,0.959,1.2032,1.8783,2.0809,90.19,76.44,59.85,30.34,0.325,16.59
+Gaussian_s1.2_rho0.3,Correlated Gaussian,"sigma=1.2mm, rho=0.3",20000,0.9533,1.1963,1.8904,2.0707,90.52,75.51,59.28,31.24,0.328,16.23
+Gaussian_s1.2_rho0.6,Correlated Gaussian,"sigma=1.2mm, rho=0.6",20000,0.9562,1.1972,1.8408,2.072,90.69,78.96,63.54,27.15,0.314,15.42
+Gaussian_s1.2_rho0.9,Correlated Gaussian,"sigma=1.2mm, rho=0.9",20000,0.958,1.2039,1.7435,2.0876,90.3,84.47,66.52,23.78,0.301,17.95
+Bias_1axis_0.8mm,Systematic Bias,"sigma=1.0mm, mu=[0.8, 0.0, 0.0]",20000,1.0399,1.2806,1.7569,1.9047,88.17,80.4,65.17,23.0,0.298,15.23
+Bias_3axis_0.6mm,Systematic Bias,"sigma=1.0mm, mu=[0.6, 0.6, 0.6]",20000,0.9437,1.1727,1.873,2.0241,91.22,76.33,58.73,32.49,0.331,17.6
+Bias_3axis_1.0mm,Systematic Bias,"sigma=1.0mm, mu=[1.0, 1.0, 1.0]",20000,1.1754,1.4235,2.3098,2.4622,83.8,58.59,37.64,46.16,0.353,20.94
+Hetero_0.7_1.0_1.3,Heteroscedastic Gaussian,"sigmas=[0.7, 1.0, 1.3]",20000,0.5598,0.7019,1.6187,1.778,99.5,83.3,72.41,27.1,0.314,10.89
+Hetero_0.6_1.2_1.6,Heteroscedastic Gaussian,"sigmas=[0.6, 1.2, 1.6]",20000,0.4799,0.6029,1.8817,2.0918,99.93,71.33,60.49,39.43,0.346,10.84
+StudentT5_s1.0_rho0.0,Heavy-tailed t5,"df=5, var-matched sigma=1.0mm, rho=0.0",20000,0.7361,1.0059,1.4701,1.7353,94.95,87.38,79.55,15.4,0.255,7.83
+StudentT5_s1.0_rho0.6,Heavy-tailed t5,"df=5, var-matched sigma=1.0mm, rho=0.6",20000,0.7428,1.0156,1.4262,1.7526,94.81,89.3,80.16,14.66,0.25,9.14
+StudentT5_s1.2_rho0.0,Heavy-tailed t5,"df=5, var-matched sigma=1.2mm, rho=0.0",20000,0.8813,1.2017,1.7607,2.0698,91.61,79.66,68.77,22.84,0.297,10.88
+StudentT5_s1.2_rho0.6,Heavy-tailed t5,"df=5, var-matched sigma=1.2mm, rho=0.6",20000,0.8826,1.2041,1.6948,2.0669,91.37,82.77,71.13,20.24,0.284,11.64
+Skewed_Gamma_s1.2,Centered Skewed Gamma,"shape=4, mean=0, sd=1.2mm",20000,0.9386,1.2035,1.8757,2.0783,92.88,80.48,63.58,29.31,0.322,16.91
+Outlier_Mix_10pct,Outlier Mixture,"90% N(0,0.8) + 10% N(0,2.5)",20000,0.7709,1.087,1.541,1.8957,94.8,88.81,82.41,12.39,0.233,6.4
